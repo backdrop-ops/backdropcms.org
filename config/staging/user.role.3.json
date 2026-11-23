@@ -423,7 +423,9 @@
         "override press published option",
         "override showcase published option",
         "override supporter published option",
-        "use installer browser"
+        "administer CAPTCHA settings",
+        "skip CAPTCHA",
+        "administer turnstile"
     ],
     "description": ""
 }

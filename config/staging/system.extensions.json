@@ -111,7 +111,9 @@
         "xmlsitemap": true,
         "xmlsitemap_engines": true,
         "xmlsitemap_node": true,
-        "youtube": true
+        "youtube": true,
+        "captcha": true,
+        "turnstile": true
     },
     "themes": {
         "backdropcms": true
