@@ -1,8 +1,9 @@
 {
     "_config_name": "contact.settings",
-    "contact_default_status": 1,
-    "contact_threshold_limit": 5,
-    "contact_threshold_window": 3600,
+    "contact_default_status": 0,
+    "contact_threshold_limit": "1",
+    "contact_threshold_window": "10800",
     "phone": "",
-    "personal": 1
+    "personal": 0,
+    "copy": 0
 }
