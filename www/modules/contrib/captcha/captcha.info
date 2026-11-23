@@ -1,0 +1,17 @@
+name = CAPTCHA
+description = Base CAPTCHA module for adding challenges to arbitrary forms.
+package = "Spam control"
+backdrop = 1.x
+type = module
+configure = admin/config/people/captcha
+
+files[] = captcha.module
+files[] = captcha.inc
+files[] = captcha.admin.inc
+files[] = captcha.install
+files[] = captcha.test
+
+; Added by Backdrop CMS packaging script on 2026-07-31
+project = captcha
+version = 1.x-1.7.7
+timestamp = 1785515229

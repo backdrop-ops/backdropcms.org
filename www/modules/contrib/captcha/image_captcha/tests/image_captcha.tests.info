@@ -1,0 +1,10 @@
+[ImageCaptchaWebTestCase]
+name = General Image CAPTCHA functionality
+description = Testing of the basic Image CAPTCHA functions.
+group = CAPTCHA
+file = image_captcha.test
+
+; Added by Backdrop CMS packaging script on 2026-07-31
+project = captcha
+version = 1.x-1.7.7
+timestamp = 1785515229

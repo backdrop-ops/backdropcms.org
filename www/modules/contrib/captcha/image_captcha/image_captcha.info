@@ -1,0 +1,18 @@
+name = "Image CAPTCHA"
+description = "Provides an image based CAPTCHA challenge."
+package = "Spam control"
+dependencies[] = captcha
+backdrop = 1.x
+type = module
+configure = admin/config/people/captcha/image_captcha
+
+files[] = image_captcha.install
+files[] = image_captcha.module
+files[] = image_captcha.admin.inc
+files[] = image_captcha.user.inc
+files[] = image_captcha.test
+
+; Added by Backdrop CMS packaging script on 2026-07-31
+project = captcha
+version = 1.x-1.7.7
+timestamp = 1785515229

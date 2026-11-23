@@ -1,0 +1,40 @@
+[CaptchaTestCase]
+name = General CAPTCHA functionality
+description = Tests the basic CAPTCHA functionality.
+group = CAPTCHA
+file = captcha.test
+
+[CaptchaAdminTestCase]
+name = CAPTCHA administration functionality
+description = Testing of the CAPTCHA administration interface and functionality.
+group = CAPTCHA
+file = captcha.test
+
+[CaptchaPersistenceTestCase]
+name = CAPTCHA persistence functionality
+description = Testing of the CAPTCHA persistence functionality.
+group = CAPTCHA
+file = captcha.test
+
+[CaptchaSessionReuseAttackTestCase]
+name = CAPTCHA session reuse attack tests
+description = Testing of the protection against CAPTCHA session reuse attacks.
+group = CAPTCHA
+file = captcha.test
+
+[CaptchaTokenInvalidationTestCase]
+name = CAPTCHA token invalidation tests
+description = Testing of the protection against CAPTCHA session reuse attacks.
+group = CAPTCHA
+file = captcha.test
+
+[CaptchaSecurityTestCase]
+name = CAPTCHA Security tests
+description = Testing of the protection against CAPTCHA attacks.
+group = CAPTCHA
+file = captcha.test
+
+; Added by Backdrop CMS packaging script on 2026-07-31
+project = captcha
+version = 1.x-1.7.7
+timestamp = 1785515229
