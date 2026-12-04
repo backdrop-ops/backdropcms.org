@@ -1,6 +1,31 @@
 {
     "name": "civicrm/civicrm-core:ckeditor",
     "url": "https://github.com/ckeditor/ckeditor-releases/archive/4.22.1.zip",
-    "checksum": "25d821447e7e7bb929fafbd341ac669f01e1625af7f5fb59e37049a1418c8c3a",
-    "ignore": null
+    "checksum": "6387dd170d47851147b986468de5f4ac1145a74552eda799bfac088d4a2d50b6",
+    "ignore": [
+        "/.*",
+        "adapters",
+        "vendor",
+        "bender-runner.config.json",
+        "bower.json",
+        "composer.json",
+        "package.json",
+        "CHANGES.md",
+        "README.md",
+        "SECURITY.md",
+        "CHANGELOG.md",
+        "readme.md",
+        "README.ru.md",
+        "_translationstatus.txt",
+        "plugins/exportpdf",
+        "samples/index.html",
+        "samples/img",
+        "samples/js",
+        "samples/old",
+        "samples/toolbarconfigurator/index.html",
+        "samples/toolbarconfigurator/lib",
+        "samples/toolbarconfigurator/js/toolbartextmodifier.js",
+        "samples/toolbarconfigurator/font/config.json",
+        "samples/toolbarconfigurator/font/LICENSE.txt"
+    ]
 }

@@ -60,12 +60,6 @@ class CRM_Mailing_Info extends CRM_Core_Component_Info {
       ],
     ]);
 
-    $emailAdd = civicrm_api3('Email', 'get', [
-      'sequential' => 1,
-      'return' => 'email',
-      'contact_id' => $contactID,
-    ]);
-
     $mesTemplate = civicrm_api3('MessageTemplate', 'get', $params + [
       'sequential' => 1,
       'is_active' => 1,
@@ -96,7 +90,6 @@ class CRM_Mailing_Info extends CRM_Core_Component_Info {
       'groupNames' => [],
       'headerfooterList' => $headerfooterList['values'],
       'mesTemplate' => $mesTemplate['values'],
-      'emailAdd' => $emailAdd['values'],
       'mailTokens' => $mailTokens['values'],
       'contactid' => $contactID,
       'requiredTokens' => $requiredTokens,

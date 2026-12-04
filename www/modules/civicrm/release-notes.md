@@ -15,12 +15,31 @@ Other resources for identifying changes are:
     * https://github.com/civicrm/civicrm-joomla
     * https://github.com/civicrm/civicrm-wordpress
 
+## CiviCRM 6.16.11
+
+Released December 2, 2026
+
+- **[Synopsis](release-notes/6.16.11.md#synopsis)**
+- **[Security advisories](release-notes/6.16.11.md#security)**
+- **[Credits](release-notes/6.16.11.md#credits)**
+- **[Feedback](release-notes/6.16.11.md#feedback)**
+
+## CiviCRM 6.16.10
+
+Released November 18, 2026
+
+- **[Synopsis](release-notes/6.16.10.md#synopsis)**
+- **[Bugs resolved](release-notes/6.16.10.md#bugs)**
+- **[Credits](release-notes/6.16.10.md#credits)**
+- **[Feedback](release-notes/6.16.10.md#feedback)**
+
 ## CiviCRM 6.16.9
 
-Released November 19, 2026
+Released November 18, 2026
 
 - **[Synopsis](release-notes/6.16.9.md#synopsis)**
 - **[Security advisories](release-notes/6.16.9.md#security)**
+- **[Bugs resolved](release-notes/6.16.9.md#bugs)**
 - **[Credits](release-notes/6.16.9.md#credits)**
 - **[Feedback](release-notes/6.16.9.md#feedback)**
 
